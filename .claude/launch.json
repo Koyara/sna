@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Music Credits Collector",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["music_credits_collector.py"],
+      "port": null
+    },
+    {
+      "name": "Music Graph Analysis",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["music_graph_analysis.py"],
+      "port": null
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python music_credits_collector.py)"
+    ]
+  }
+}
